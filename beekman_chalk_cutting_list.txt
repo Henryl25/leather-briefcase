@@ -25,7 +25,10 @@ SPLIT STRAP LEATHER — ACTUAL THICKNESS 1.2 mm
  O  Buckle keeper                                 qty 1   90 x 12 mm — Trial fold to finished strap thickness.
 
 NOTES: AB 440 × 615 mm is not a validated final piece. Mark its bounding envelope first.
+AF   440 × 240 mm   1   MAIN HIDE / OFFCUT — RESERVE ONLY; shaped underside facing (scooped before dowel)
 No bag feet, no separate D-ring mounting loops. Four screw-pin rings go on the continuous top rail.
 The existing strap lengths need reconciliation before cutting; final hinge and holes also require mock-up.
 UPDATE 2026-12-13: Strap and handle stock was split to 1.2 mm, not 1.5 mm. Laminated pairs are approximately 2.4 mm before adhesive/webbing. Do not cut finished lengths until hardware and stock are checked.
 FLAP: Current AB design is ONE leather layer across the front flap. A possible underside leather facing (which would make the flap double-layered) is not included in this cutting list and must be decided after reviewing the reference and testing thickness. Reserve suitable offcuts; do not cut a second flap layer yet.
+
+REVISION — SHAPED UNDERSIDE FLAP FACING (PART AF): Reserve 1 × 440 × 240 mm rectangle; do not cut final outline yet. AF is a separate facing on the underside of AB's forward flap only. Its top edge scoops downward in the centre and extends higher at side edges outside the dowel and four ring positions. Target 1.0–1.2 mm by skiving/splitting; test against wrapped rail before fixing. Glue flesh-to-flesh, stitch along the curved flap perimeter, and securely finish/anchor upper ends. NO facing over dowel, ring pin holes or back wall.
