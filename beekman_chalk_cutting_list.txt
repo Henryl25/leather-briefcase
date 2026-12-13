@@ -1,0 +1,31 @@
+BEEKMAN BRIEFCASE — CHALK MARKING ENVELOPES
+Development dimensions only. Mark, do not cut, until confirmed.
+
+MAIN HIDE
+AB  Continuous flap / dowel wrap / back wall      qty 1   440 x 615 mm — PROVISIONAL. Keep rectangular; final flap contour and rail turn depend on a physical mock-up.
+ A  Front body panel                              qty 1   440 x 340 mm — Keep full rectangle until seam method and pocket placement are tested.
+ C  Front slip pocket                             qty 1   420 x 235 mm — Upper contour is not a straight-line final cut; leave it rectangular for chalk.
+ G  Rear exterior slip pocket                     qty 1   420 x 230 mm — Applied to back wall of AB. Final top opening and attachment location unverified.
+ D  Left side gusset                              qty 1   120 x 340 mm — 120 mm includes provisional overlap margins; seam arrangement not finalized.
+ E  Right side gusset                             qty 1   120 x 340 mm — Keep paired orientation and similar grain/firmness.
+ F  Bottom gusset                                 qty 1   120 x 440 mm — Will meet side gussets at corners; retain full length until dry-fit.
+ H  Turn-lock tab face                            qty 2   55 x 110 mm — Two layers, final profile and lock location only after mock-up.
+ P  Interior zipper pocket panel                  qty 1   285 x 210 mm — Optional slimmer leather could reduce pocket bulk; zipper cutout TBD.
+ Q  Interior organiser tabs (optional)            qty 3   80 x 55 mm — Do not cut until interior layout is decided.
+
+OFFCUTS
+ T  Dowel-turn test coupons                       qty 2   95 x 60 mm — Prototype with actual dowel, leather and hardware.
+ V  Rail junction reinforcement (optional)        qty 2   100 x 55 mm — Not separate ring loops. Only if prototype indicates benefit.
+
+SPLIT STRAP LEATHER — ACTUAL THICKNESS 1.2 mm
+ K  Long shoulder strap faces                     qty 2   1400 x 25 mm — Length is provisional; total cut run must be checked against supplied split stock.
+ L  Buckle segment faces                          qty 2   280 x 25 mm — Measure actual folded buckle-end length first.
+ M  Top handle skins                              qty 2   260 x 35 mm — Inner ring-to-ring span and comfortable hand clearance set final length.
+ N  Sliding shoulder-pad skins (optional)         qty 2   220 x 55 mm — Optional comfort accessory.
+ O  Buckle keeper                                 qty 1   90 x 12 mm — Trial fold to finished strap thickness.
+
+NOTES: AB 440 × 615 mm is not a validated final piece. Mark its bounding envelope first.
+No bag feet, no separate D-ring mounting loops. Four screw-pin rings go on the continuous top rail.
+The existing strap lengths need reconciliation before cutting; final hinge and holes also require mock-up.
+UPDATE 2026-12-13: Strap and handle stock was split to 1.2 mm, not 1.5 mm. Laminated pairs are approximately 2.4 mm before adhesive/webbing. Do not cut finished lengths until hardware and stock are checked.
+FLAP: Current AB design is ONE leather layer across the front flap. A possible underside leather facing (which would make the flap double-layered) is not included in this cutting list and must be decided after reviewing the reference and testing thickness. Reserve suitable offcuts; do not cut a second flap layer yet.
